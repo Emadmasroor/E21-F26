@@ -1,5 +1,5 @@
 ---
-title: "HW 11"
+title: "HW 11 Solutions"
 order: 110
 date: 11-26-2026
 date-format: long

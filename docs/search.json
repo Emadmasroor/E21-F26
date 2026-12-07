@@ -2396,66 +2396,66 @@
   {
     "objectID": "Homework/HW11/solutions.html#by-hand",
     "href": "Homework/HW11/solutions.html#by-hand",
-    "title": "HW 11",
+    "title": "HW 11 Solutions",
     "section": "1.1 By Hand",
     "text": "1.1 By Hand\nUse the Golden Section Search Method to locate the maximum of the function \\(f(x) = -x^6 - 2x^4 -3x+1\\) between \\(x=-1\\) and \\(x=0.5\\). There is only one such maximum. Do this by filling out the following table up to the number of rows indicated, either by hand or electronically by downloading the LaTeX template.\n\\[\n\\begin{array}{l|p{1.3cm}|p{2.5cm}|p{2.5cm}|p{1.7cm}|p{1.8cm}|p{1.5cm}}\nStep & $a$ & $x_1 = b - Rh$ & $x_2 = a + Rh$ & b & $h$ & next\\\\ \\hline\n0 &  & $x =$  &$x =$  &  & \\phantom{1.2345}  & \\\\  \n  &  &  &  &  &  & \\\\\n   &  & $f =$ &$f=$  &  &  & \\\\\n    &  &  &  &  &  & \\\\ \\hline\n1     &  &$x =$   &$x =$  &  &  & \\\\  \n  &  &  &  &  &  & \\\\\n   &  & $f =$ &$f =$  &  &  & \\\\\n    &  &  &  &  &  & \\\\ \\hline\n2     &  &$x =$   &$x =$   &  &  & \\\\  \n  &  &  &  &  &  & \\\\\n   &  & $f =$ &$f =$  &  &  & \\\\\n    &  &  &  &  &  & \\\\ \\hline\n3     &  &$x =$   &$x =$  &  &  & \\\\  \n  &  &  &  &  &  & \\\\\n   &  &$f =$  &$f =$   &  &  & \\\\\n    &  &  &  &  &  & \\\\ \\hline\n4     &  &$x =$   &$x =$  &  &  & \\\\  \n  &  &  &  &  &  & \\\\\n   &  &$f =$  &$f =$   &  &  & \\\\\n    &  &  &  &  &  & \\\\ \\hline\n5     &  &$x =$   &$x =$  &  &  & \\\\  \n  &  &  &  &  &  & \\\\\n   &  &$f =$  & $f =$ &  &  & \\\\\n    &  &  &  &  &  & \\\\ \\hline\n6     &  &$x =$   &$x =$   &  &  & \\\\  \n  &  &  &  &  &  & \\\\\n   &  &$f =$  &$f =$  &  &  & \\\\\n     &  &  &  &  &  & \\\\\n\\end{array}\n\\]\n\n\n\n\n\n\n\nNoteSolution\n\n\n\n\\[\n\\begin{array}{l|p{1.3cm}|p{2.5cm}|p{2.5cm}|p{1.7cm}|p{1.8cm}|p{1.5cm}}\nStep & $a$ & $x_1 = b - Rh$ & $x_2 = a + Rh$ & b & $h$ & next\\\\ \\hline\n0   &       & $x = -0.4271$     &$x =-0.0729$  &  & \\phantom{1.2345}  & $f_1&gt;f_2$ \\\\  \n    & $-1.0$    &  &            & $0.5$             & $1.5 R^0$  & $\\implies$ \\\\\n    &       & $f = 2.2086$      &$f=1.2188$  &      & $=1.5$  &$\\left[ a,x_2 \\right]$  \\\\\n        &       &  &  &  &  & \\\\ \\hline\n1       &       &$x = -0.6459$      &$x = -0.4271$  &  &  &$f_1&gt;f_2$ \\\\  \n    & $-1.0$    &  &            & $-0.0729$         & $1.5R^1$  & $\\implies$ \\\\\n    &       & $f =2.5170$       &$f =2.2086$  &     & $=0.9271$  &$\\left[ a,x_2 \\right]$ \\\\\n        &       &  &  &  &  & \\\\ \\hline\n2       &       &$x =-0.7812$       &$x =-0.6459$   &  &  & $f_1&lt;f_2$ \\\\  \n    & $-1.0$ &  &               &  $-0.4271$        &$1.5R^2$ & $\\implies$ \\\\\n    &       & $f = 2.3716$      &$f =2.5170$  &     &$=0.5729$ &$\\left[ x_1,b \\right]$\\\\\n        &       &  &  &  &  & \\\\ \\hline\n3       &       &$x =-0.6459$       &$x =0.5623$  &  &  &$f_1&gt;f_2$ \\\\  \n    & $-0.7812$ &  &            &  $-0.4271$        &$1.5R^3$  & $\\implies$\\\\\n    &       &$f = 2.5170$       &$f =2.4554$   &    &$=0.3541$  & $\\left[ a,x_2 \\right]$\\\\\n        &       &  &  &  &  & \\\\ \\hline\n4       &       &$x =-0.6976$       &$x =0.6459$  &  &  & $f_1&lt;f_2$ \\\\  \n    & $-0.7812$  &  &           & $-0.5623$         &$1.5R^4$  & $\\implies$\\\\\n    &       &$f = 2.5039$       &$f =2.5170$   &        & $=0.2188$ & $\\left[ x_1,b \\right]$\\\\\n        &       &  &  &  &  & \\\\ \\hline\n5       &       &$x =-0.6459$       &$x =-0.6140$  &  &  &$f_1&gt;f_2$ \\\\  \n    & $-0.6976$ &  &            &  $-0.5623$        &$1.5R^5$  &$\\implies$ \\\\\n    &       &$f =2.5170$        &$f =2.5041$ &              & $=0.1353$  & $\\left[ a,x_2 \\right]$ \\\\\n        &       &  &  &  &  & \\\\ \\hline\n6       &       &$x =-0.6656$       &$x =-0.6459$   &  &  & $f_1&gt;f_2$\\\\  \n    &$-0.6976$  &  &            & $-0.6141$         &$1.5R^6$  &$\\implies$\\\\\n    &       &$f =2.5173$        &$f =2.5170$  &         & $=0.0836$ & $\\left[ a,x_2 \\right]$  \\\\\n        &       &  &  &  &  & \\\\\n\\end{array}\n\\]",
     "crumbs": [
       "Homepage",
       "Homework",
       "HW 11",
-      "HW 11"
+      "HW 11 Solutions"
     ]
   },
   {
     "objectID": "Homework/HW11/solutions.html#with-python",
     "href": "Homework/HW11/solutions.html#with-python",
-    "title": "HW 11",
+    "title": "HW 11 Solutions",
     "section": "1.2 With Python",
     "text": "1.2 With Python\nWrite a Python function that uses the Golden Section Search algorithm to find a maximum of the function \\(f(x)\\).\nYour function should accept the following arguments:\n\na function, which is to be optimized\nTwo real numbers a and b, corresponding to the left-ward and right-ward edges of the region which is to be searched for an optimum,\na parameter tol, which in practice will be a small number such as 1e-6 or similar.\n\nThe output returned by your function should be a single numerical value of the latest estimate of the turning point of the given function. The program should conclude when the size of the bracket has successfully been brought down to less than tol.\n\n\n\n\n\n\nNoteSolutions\n\n\n\nThe given code prints out all of its reasoning.\nimport math\nimport numpy as np\ndef search(f,a,b,tol):\n    R = 0.618033989\n    converged = False\n    while not converged:\n        x1 = b - R*(b-a)\n        x2 = a + R*(b-a)\n\n        f1 = f(x1)\n        f2 = f(x2)\n\n        print(f\"x1 = {x1:.3f}, x2 = {x2:.3f}\")\n        print(f\"fx1 = {f(x1):.3f}, fx2 = {f(x2):.3f}\")\n\n        if f1 &gt; f2:\n            print(\"discard right side. Use [a,x2]\")\n            # a remains a\n            b = x2 # What was originally x2 is now b.\n            x2 = x1 # What was originally x1 is now x2.\n            x1 = b - R*(b-a)\n        elif f1 &lt; f2:\n            print(\"discard left side. Use [x1,b]\")\n            # b remains b\n            a = x1 # What was originally x1 is now a\n            x1 = x2 # What was originally x2 is now x1\n            x2 = a + R*(b-a)\n        print(f\"Now, a = {a:.3f}, x1 = {x1}, x2 = {x2}, b = {b}\")\n        print(\"---\")\n        if abs(b-a) &lt; tol:\n            converged = True\n            optim_x = (x2+x1)/2\n    return optim_x\n\ndef func2(x):\n    return np.sin(2.0*x)\n\nprint(search(func2,0.0,1.4,1e-6))\n\n\nTest your function by finding two different maxima of the following function. Illustrate that you have done this correctly by generating a plot of the function together with points indicating the minima and maxima that you find.\nimport numpy as np\n\ndef f1(x): return np.exp(-0.5*x)*np.sin(x))\n\n\n\n\n\n\nTipSolution\n\n\n\n\nimport math\nimport numpy as np\nimport matplotlib.pyplot as plt\ndef search(f,a,b,tol):\n    R = 0.618033989\n    converged = False\n    while not converged:\n        x1 = b - R*(b-a)\n        x2 = a + R*(b-a)\n\n        f1 = f(x1)\n        f2 = f(x2)\n\n        #print(f\"a = {a:.3f}, x1 = {x1:.3f}, x2 = {x2:.3f}, b = {b:.3f}\")\n        #print(f\"fx1 = {f(x1):.3f}, fx2 = {f(x2):.3f}\")\n\n        if f1 &gt; f2:\n            #print(\"discard right side. Use [a,x2]\")\n            # a remains a\n            b = x2 # What was originally x2 is now b.\n            x2 = x1 # What was originally x1 is now x2.\n            x1 = b - R*(b-a)\n        elif f1 &lt; f2:\n            #print(\"discard left side. Use [x1,b]\")\n            # b remains b\n            a = x1 # What was originally x1 is now a\n            x1 = x2 # What was originally x2 is now x1\n            x2 = a + R*(b-a)\n        #print(f\"Now, a = {a:.3f}, x1 = {x1}, x2 = {x2}, b = {b}\")\n        #print(\"---\")\n        if abs(b-a) &lt; tol:\n            converged = True\n            optim_x = (x2+x1)/2\n    return optim_x\n\ndef func2(x):\n    return np.sin(2.0*x)\n\ndef func3(x):\n    return np.exp(-0.5*x)*np.sin(x)\n\nx_optim1 = search(func3,5.9,9.5,1e-4)\nx_optim2 = search(func3,0,3,1e-4)\n        \nx_plot = np.linspace(0,10,101)\ny_plot = func3(x_plot)\n\nplt.plot(x_plot,y_plot,'k-')\nplt.scatter([x_optim1,x_optim2],[func3(x_optim1),func3(x_optim2)])\nplt.show()",
     "crumbs": [
       "Homepage",
       "Homework",
       "HW 11",
-      "HW 11"
+      "HW 11 Solutions"
     ]
   },
   {
     "objectID": "Homework/HW11/solutions.html#working-out-the-steps-by-hand",
     "href": "Homework/HW11/solutions.html#working-out-the-steps-by-hand",
-    "title": "HW 11",
+    "title": "HW 11 Solutions",
     "section": "3.1 Working out the steps by hand",
     "text": "3.1 Working out the steps by hand\nMinimize the function \\[ f(\\boldsymbol{x}) = f(x,y) = (x-1)^2 + (y+1)^2 + xy \\label{fmin}\n\\] using naive \\(n\\)-dimensional optimization by hand for four steps, cycling through the direction vectors \\[\n\\boldsymbol{v_1} = \\begin{bmatrix} 1 \\\\ 1\\end{bmatrix}, \\quad \\boldsymbol{v_2} = \\begin{bmatrix} 0 \\\\ 1 \\end{bmatrix},\n\\] starting with the guess \\[\n\\boldsymbol{x_0} = \\begin{bmatrix} x_0  \\\\ y_0 \\end{bmatrix} = \\begin{bmatrix} -1 \\\\ 2 \\end{bmatrix}.\n\\] This function is simple enough that you should not need to use an optimization program to carry out each of the 1-dimensional optimizations; instead, you should be able to do these by hand using single-variable calculus.\nAt each step, calculate the ‘true relative error’ in \\(\\boldsymbol{x}\\) by comparing against the correct value of the minimum, and the ‘approximate relative error’ by comparing against the previously-computed value (i.e., compare step 1 against step 0, step 2 against step 1, etc.). These errors can be calculated using the following definitions:\n\\[\\text{True relative error } = \\frac{\\left \\lVert \\boldsymbol{x} - \\boldsymbol{x}_{\\text{true}} \\right \\rVert }{ \\left \\lVert \\boldsymbol{x}_{\\text{true}} \\right\\rVert} , \\text{ and}\\]\n\\[\\text{Approximate relative error } = \\frac{ \\left\\lVert \\boldsymbol{x}_{\\text{current}} - \\boldsymbol{x}_{\\text{previous}} \\right \\rVert}{ \\left \\lVert \\boldsymbol{x}_{\\text{previous}} \\right \\rVert}.\n\\]\nNote that you can find the correct answer by solving a math problem; take derivatives of \\(f\\) with respect to \\(x\\) and \\(y\\), equate them to zero, and solve the resulting equations ‘by hand’.\nAlso, recall that the norm of a vector is \\(\\left \\lVert \\boldsymbol{x} \\right \\rVert = \\sqrt{x_1^2+x_2^2 + ... + x_n^2}\\)\nTabulate your results in the follwing format:\n\n\n\n\n\n\n\n\n\n\n\n\nStep 0\nStep 1\nStep 2\nStep 3\nStep 4\n\n\n\n\n\\(x\\)\n\\(-1\\)\n\n\n\n\n\n\n\\(y\\)\n\\(\\phantom{-}2\\)\n\n\n\n\n\n\n\\(f(x,y)\\)\n\\(11\\)\n\n\n\n\n\n\nTrue relative error\n\\(\\approx 1.768\\)\n\n\n\n\n\n\nApprox. relative error\nN/A\n\n\n\n\n\n\n\n\n\n\n\n\n\nTipSolution\n\n\n\n\\[\n\\begin{array}{|c|c|l|l|l|l|}\n\\hline\n& \\text{Step 0} & \\text{Step 1} & \\text{Step 2} & \\text{Step 3} & \\text{Step 4} \\\\ \\hline\nx & -1 & -1.5 & -1.5 & -0.625 & -0.625 \\\\ \\hline\ny & 2 & +1.5 & -0.25 & +0.625 & -0.6875 \\\\ \\hline\nf(x,y) & 11 & 10.25 & 7.1875 & 4.8906 & 3.1679 \\\\ \\hline\n\\text{True relative error} & 1.7677 & 1.7500 & 1.3835 & 1.3125 & 1.0376 \\\\ \\hline\n\\text{Approx. relative error} & \\text{--} & 0.3162 & 0.8249 & 0.8137 & 1.4849 \\\\ \\hline\n\\end{array}\n\\]",
     "crumbs": [
       "Homepage",
       "Homework",
       "HW 11",
-      "HW 11"
+      "HW 11 Solutions"
     ]
   },
   {
     "objectID": "Homework/HW11/solutions.html#illustrate",
     "href": "Homework/HW11/solutions.html#illustrate",
-    "title": "HW 11",
+    "title": "HW 11 Solutions",
     "section": "3.2 Illustrate",
     "text": "3.2 Illustrate\nIllustrate the steps from the previous problem graphically on the following plot, which shows contours of \\(f(\\boldsymbol{x})\\). Label the points \\(\\boldsymbol{x}_0\\) through \\(\\boldsymbol{x}_4\\), as well as the direction vectors \\(\\boldsymbol{v}_1\\) and \\(\\boldsymbol{v}_2\\) drawn at the appropriate locations. Altogether, you will have five points connected by four lines: two lines will have the direction of \\(\\boldsymbol{v}_1\\) and two will have the direction of \\(\\boldsymbol{v}_2\\). You may either use repeated labels or label the successive directions \\([\\boldsymbol{v}_1, \\boldsymbol{v}_2, \\boldsymbol{v}_3, \\boldsymbol{v}_4]\\)\n\n\n\n\n\n\nTipSolution",
     "crumbs": [
       "Homepage",
       "Homework",
       "HW 11",
-      "HW 11"
+      "HW 11 Solutions"
     ]
   },
   {
     "objectID": "Homework/HW11/solutions.html#centroid-calculation",
     "href": "Homework/HW11/solutions.html#centroid-calculation",
-    "title": "HW 11",
+    "title": "HW 11 Solutions",
     "section": "4.1 Centroid calculation",
     "text": "4.1 Centroid calculation\nA rectangle is to be cut out of a square cross-section, shown in the figure here. The width of the cut-out rectangle is fixed at \\(0.2\\) meters but its length is variable, and is equal to \\(x\\) meters.\nFind the value of \\(x\\) that minimizes \\(d\\), the distance of the centroid \\(C\\) of the cross-section from its bottom edge. In the process, write down a mathematical optimization problem.\n\n\n\n\n\n\n\nTipSolution\n\n\n\n\nThe equation can be derived as below.\nCentroid:\n\\[\nd = \\frac{\\int y \\, dA}{\\int dA}\n\\]\n\\[\n\\begin{aligned}\nd &= \\frac{\\displaystyle \\int_{0}^{0.4 - x} 0.4 y \\, dy + \\int_{0.4 - x}^{0.4} 0.2 y \\, dy}{\\displaystyle \\int_{0}^{0.4 - x} 0.4 \\, dy + \\int_{0.4 - x}^{0.4} 0.2 \\, dy} \\\\[1.4em]\n  &= \\frac{\\left. 0.2 y^2 \\right|_{0}^{0.4 - x} + \\left. 0.1 y^2 \\right|_{0.4 - x}^{0.4}}{\\left. 0.4 y \\right|_{0}^{0.4 - x} + \\left. 0.2 y \\right|_{0.4 - x}^{0.4}} \\\\[1.4em]\n  &= \\frac{0.2(0.4 - x)^2 + 0.1(0.4^2) - 0.1(0.4 - x)^2}{0.4(0.4 - x) + 0.2 \\times 0.4 - 0.2 \\times (0.4 - x)} \\\\[1.4em]\n  &= \\frac{0.1(0.4 - x)^2 + 0.1(0.4^2)}{0.2(0.4 - x) + 0.2 \\times 0.4}\n\\end{aligned}\n\\]\nThen, if we wish to write a program that solves the above optimization problem, it goes here:\n\nfrom scipy.optimize import minimize_scalar\nimport matplotlib.pyplot as plt\nimport numpy as np\n\ndef ff(x):\n    return (0.1*(0.4-x)**2+0.1*0.4**2)/(0.2*(0.4-x)+0.2*0.4)\n\ncheck = minimize_scalar(ff,bounds=[0,0.4],method=\"bounded\")\nprint(f\"Distance to centroid d is minimized at x = {check.x:.3f}\")\n\nDistance to centroid d is minimized at x = 0.234",
     "crumbs": [
       "Homepage",
       "Homework",
       "HW 11",
-      "HW 11"
+      "HW 11 Solutions"
     ]
   },
   {
