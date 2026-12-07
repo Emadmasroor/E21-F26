@@ -869,7 +869,7 @@ Step &amp; $a$ &amp; $x_1 = b - Rh$ &amp; $x_2 = a + Rh$ &amp; b &amp; $h$ &amp;
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<div id="21eee43d" class="cell" data-execution_count="1">
+<div id="7eb83302" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-label="1"></a><span class="im">import</span> math</span>
 <span id="cb3-2"><a href="#cb3-2" aria-label="2"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb3-3"><a href="#cb3-3" aria-label="3"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
@@ -967,9 +967,9 @@ Step &amp; $a$ &amp; $x_1 = b - Rh$ &amp; $x_2 = a + Rh$ &amp; b &amp; $h$ &amp;
 </div>
 <div class="callout-body-container callout-body">
 <ol type="1">
-<li>To lie on a circle is to satisfy the following equation, <span class="math display">\[(x-x_0)^2 + (y-y_0) = r^2\]</span> which lends itself to a ‘constraint equation’ definition, i.e.&nbsp;<span class="math display">\[P(\boldsymbol{x}) = (x-x_0)^2 + (y-y_0)^2 - r^2\]</span></li>
+<li>To lie on a circle is to satisfy the following equation, <span class="math display">\[(x-x_0)^2 + (y-y_0) = r^2\]</span> which lends itself to a ‘constraint equation’ definition, i.e.&nbsp;<span class="math inline">\(P(\boldsymbol{x}) =\lambda g(\boldsymbol{x})^2\)</span>, where <span class="math display">\[g(\boldsymbol{x}) = (x-x_0)^2 + (y-y_0)^2 - r^2\]</span></li>
 <li>To lie on the left half of the plane <span class="math inline">\(y = 2x\)</span> is for <span class="math inline">\(y\)</span> to be ever greater than <span class="math inline">\(2x\)</span>. This can be expressed as <span class="math inline">\(y \geq 2x \implies (2x-y) \leq 0\)</span>. So the penalty function is <span class="math display">\[P(\boldsymbol{x}) = \max \{ 0, 2x-y \} \]</span></li>
-<li>The penalty function is <span class="math display">\[P(\boldsymbol{x}) = \frac{x^2}{2^2} + \frac{y^2}{b^2} - 1\]</span></li>
+<li>The penalty function is <span class="math inline">\(P(\boldsymbol{x}) =\lambda g(\boldsymbol{x})^2\)</span>, where <span class="math display">\[g(\boldsymbol{x}) = \frac{x^2}{2^2} + \frac{y^2}{b^2} - 1\]</span></li>
 <li>A point is inside the given rectangle when it satisfies the following four inequalities. <span class="math display">\[\begin{align} x \leq &amp; 4 \\ x \geq &amp; 1 \\ y \leq &amp; 6 \\ y \geq &amp; 1 \end{align}\]</span> We can write each of these as functions that must be less than zero to satisfy the constraint. <span class="math display">\[\begin{align}h_1(\boldsymbol{x}) =&amp; x-4 \\ h_2(\boldsymbol{x}) =&amp; 1-x \\ h_3(\boldsymbol{x}) =&amp; y-6 \\ h_4(\boldsymbol{x}) =&amp; 1-y\end{align}\]</span> The penalty function has to take into account that when a given point is outside one of the designated boundaries, the associated <span class="math inline">\(h\)</span> function is negative. <span class="math display">\[P(\boldsymbol{x}) = \max \{ 0,(x-4) \}^2 + \max \{ 0,(1-x) \}^2 + \max \{ 0,(y-6) \}^2 + \max \{ 0,(1-y) \}^2\]</span> or, as the textbook writes it, <span class="math display">\[P(\boldsymbol{x}) = \sum_i^4 \{ max(0, h_j(\boldsymbol{x}))]\}^2\]</span></li>
 </ol>
 </div>
@@ -1128,7 +1128,7 @@ d &amp;= \frac{\displaystyle \int_{0}^{0.4 - x} 0.4 y \, dy + \int_{0.4 - x}^{0.
 \end{aligned}
 \]</span></p>
 <p>Then, if we wish to write a program that solves the above optimization problem, it goes here:</p>
-<div id="3e5c83bb" class="cell" data-execution_count="2">
+<div id="104819ca" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-label="1"></a><span class="im">from</span> scipy.optimize <span class="im">import</span> minimize_scalar</span>
 <span id="cb4-2"><a href="#cb4-2" aria-label="2"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
 <span id="cb4-3"><a href="#cb4-3" aria-label="3"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
