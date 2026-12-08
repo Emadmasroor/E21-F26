@@ -99,7 +99,7 @@ Optimization
      - Constant increment $0.1, 0.2, 0.3, 0.4, ...$
      - Increasing increment $0.1, 0.2, 0.4, 0.8,...$
      - Decreasing increment $0.1, 0.2, 0.25, 0.26, ...$
-3. When $f(x_{n}) < f(x_{n-1})$, you have successfully **bracketed** the maximum between $x_{n-1}$ and $x_n$.
+3. When $f(x_{n}) < f(x_{n-1})$, you have successfully **bracketed** the maximum between $x_{n-2}$ and $x_n$.
 
 ### Python function for bracketing
 
